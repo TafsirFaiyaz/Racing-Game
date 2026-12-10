@@ -23,6 +23,7 @@ V = Player 2 camera change
 P = Pause bar
 
 Be sure to experience MULTIPLE LEVELS!!!!!!
+I hope you Enjoy playing the game
 
 GAME ON!!!!!!!
 
